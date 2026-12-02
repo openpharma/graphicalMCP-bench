@@ -8,4 +8,14 @@ The last column is the optimum of each scenario's first metric (re-evaluated, ±
 
 | Scenario | Author | k | alpha | Marginal power | Correlation | Constraints | Optimum |
 |---|---|---|---|---|---|---|---|
+| [Equal marginal power 0.90, k = 3, independence](scenarios/equal_k3_mp90_rho00.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | independent | none | `er` = 2.6432 ± 0.0007 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.25](scenarios/equal_k3_mp90_rho25.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.25 | none | `er` = 2.6201 ± 0.0007 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.5](scenarios/equal_k3_mp90_rho50.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.5 | none | `er` = 2.5959 ± 0.0008 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.6](scenarios/equal_k3_mp90_rho60.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.6 | none | `er` = 2.5853 ± 0.0009 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.65](scenarios/equal_k3_mp90_rho65.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.65 | none | `er` = 2.5797 ± 0.0009 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.7](scenarios/equal_k3_mp90_rho70.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.7 | none | `er` = 2.5748 ± 0.0009 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.75](scenarios/equal_k3_mp90_rho75.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.75 | none | `er` = 2.5727 ± 0.0010 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.8](scenarios/equal_k3_mp90_rho80.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.8 | none | `er` = 2.5830 ± 0.0011 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.85](scenarios/equal_k3_mp90_rho85.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.85 | none | `er` = 2.5987 ± 0.0011 |
+| [Equal marginal power 0.90, k = 3, equicorrelation 0.9](scenarios/equal_k3_mp90_rho90.md) | Dong Xi | 3 | 0.025 | 0.9, 0.9, 0.9 | equicorrelated, rho = 0.9 | none | `er` = 2.6179 ± 0.0011 |
 | [Example: two doses and a secondary endpoint](scenarios/example_k3.md) | AI test | 3 | 0.025 | 0.9, 0.8, 0.7 | rho from 0 to 0.5 | weights, transitions | `er` = 2.2336 ± 0.0040 |
